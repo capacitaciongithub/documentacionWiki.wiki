@@ -32,8 +32,6 @@ El presente documento explica cómo proceder con las tareas asociadas al módulo
 |Tipo de inconsistencia|Videos|Imágenes de ejemplo|
 |-----|-----|-----|
 |Error en tabla control contabilidad|1. Cómo obtener la planilla control contabilidad
-
 2.- Consideraciones generales|Ejemplo|
 |Consultas lentas|1.- Extraer Log de consultas
-
 2.- Consideraciones generales|Ejemplo|
