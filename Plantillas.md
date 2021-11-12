@@ -1,6 +1,6 @@
-# FICHA DE INGRESO CLIENTES COMEX
+# Ficha de ingreso clientes Comex
 
-## DATOS GENERALES
+## Datos generales
 
 |||
 |-----|-----|
