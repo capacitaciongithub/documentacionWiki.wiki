@@ -1,7 +1,7 @@
 # FICHA DE INGRESO CLIENTES COMEX
 
-| **I. DATOS GENERALES** | |
-| --- | --- |
+## DATOS GENERALES
+
 | - Tipo empresa: | - Razón social: |
 | - Giro : | - Rut: |
 | - Dirección casa matriz: | - Fono-Fax: |
