@@ -3,6 +3,7 @@
 ## DATOS GENERALES
 
 | - Tipo empresa: | - Razón social: |
+|-----|-----|
 | - Giro : | - Rut: |
 | - Dirección casa matriz: | - Fono-Fax: |
 | - Encargado Comex: | - Rubro: |
