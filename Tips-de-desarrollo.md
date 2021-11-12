@@ -1,4 +1,4 @@
-## ¿Cómo bloquear una columna de una grilla FpSpread para evitar su edición por parte del usuario?
+### ¿Cómo bloquear una columna de una grilla FpSpread para evitar su edición por parte del usuario?
 
 Para poder bloquear alguna columna de una grilla FpSpread, se logra con la siguiente instrucción: 
 
@@ -11,7 +11,7 @@ Donde:
 |nombreGrilla|id de la grilla que desea bloquear|
 |índice|el índice el cual desea bloquea|
 
-## ¿Cómo puedo a través de código SQL obtener la descripción de un campo de una tabla?
+### ¿Cómo puedo a través de código SQL obtener la descripción de un campo de una tabla?
 
 Para obtener la descripción de un campo de una tabla en especifico, se debe de seguir el siguiente código SQL:
 
