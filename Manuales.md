@@ -27,7 +27,7 @@ El ejecutor de la actividad debe poseer los siguientes conocimientos:
 El presente documento explica cómo proceder con las tareas asociadas al módulo Inconsistencia de datos del mismo día (no corresponde que se de otro día ya que son diarias), ya sean del proyecto AG, COMEX o cualquier otro. Cabe señalar que debe estar instruido en el funcionamiento de las aplicaciones en términos contables y/o aduaneros a nivel general, ya que en caso de no contar con los conocimientos no podrá llevar a cabo de manera efectiva el proceso de regularización de las inconsistencias.
 
 
-## Tipo de Inconsistencia 
+## Tipos de Inconsistencia 
 
 |Tipo de inconsistencia|Videos|Imágenes de ejemplo|
 |-----|-----|-----|
