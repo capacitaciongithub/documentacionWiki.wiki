@@ -2,6 +2,7 @@
 
 ## DATOS GENERALES
 
+|||
 |-----|-----|
 | - Tipo empresa: | - Razón social: |
 | - Giro : | - Rut: |
